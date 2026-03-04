@@ -23,6 +23,6 @@
     "sass-loader": "^14.2.1",
     "vuepress": "2.0.0-rc.13",
     "vuepress-theme-hope": "2.0.0-rc.47",
-    "webpack": "^5.91.0"
+    "webpack": "^5.104.1"
   }
 }
